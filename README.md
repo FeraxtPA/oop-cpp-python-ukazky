@@ -9,6 +9,7 @@ cd 03_nemennost
 g++ -std=c++17 main.cpp -o priklad
 ```
 
+CMake build všech programů
 
 ```sh
 cmake -S . -B build
