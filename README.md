@@ -2,7 +2,16 @@
 
 ## C++
 
-Potřebuješ překladač s podporou C++17 a CMake 3.16 nebo novější. V kořenové složce sestav všechny ukázky:
+Pro jednotlivé příklady stačí překladač s podporou C++17. Z kořenové složky repozitáře můžeš například přeložit ukázku neměnnosti:
+
+```sh
+cd 03_nemennost
+g++ -std=c++17 main.cpp -o priklad
+```
+
+Na Windows spusť `.\priklad.exe`, na Linuxu a macOS `./priklad`. S Clangem použij místo `g++` příkaz `clang++`. Jen v ukázce `08_tovarna` přidej k překladu `-I../third_party` kvůli přiložené knihovně JSON.
+
+Pokud chceš sestavit všech 11 příkladů najednou, můžeš v kořenové složce použít CMake 3.16 nebo novější:
 
 ```sh
 cmake -S . -B build
