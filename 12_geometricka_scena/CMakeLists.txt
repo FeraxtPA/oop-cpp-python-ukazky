@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.16)
+project(oop_scene LANGUAGES CXX)
+add_executable(scene cpp/main.cpp)
+target_compile_features(scene PRIVATE cxx_std_17)
+target_include_directories(scene PRIVATE ../third_party)

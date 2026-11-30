@@ -1,0 +1,4 @@
+layer,id,type,area_before,area_after
+Základ,S1,square,9.0,36.0
+Základ,R1,rectangle,6.0,24.0
+Detaily,T1,triangle,4.5,18.0

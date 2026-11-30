@@ -1,0 +1,18 @@
+{
+  "scale": 2,
+  "layers": [
+    {
+      "name": "Základ",
+      "shapes": [
+        {"type": "square", "id": "S1", "side": 3},
+        {"type": "rectangle", "id": "R1", "width": 2, "height": 3}
+      ]
+    },
+    {
+      "name": "Detaily",
+      "shapes": [
+        {"type": "triangle", "id": "T1", "base": 3, "height": 3}
+      ]
+    }
+  ]
+}
